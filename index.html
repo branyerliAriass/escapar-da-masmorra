@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>escapar da masmorra</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="cenario-passo0.png" alt="">
+            <p>Acorda numa masmorra escura, iluminada apenas pelas tochas do local, sem qualquer lembrança de como ou por que está ali. As opções são ficar ali e morrer de fome ou fugir e sobreviver, além de encontrar as respostas de como chegou àquele lugar.</p>
+            <button class="btn-proximo" data-proximo="1">forçar a porta</button>
+            <button class="btn-proximo" data-proximo="2">não fazer nada</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Aproxima-se da porta e percebe que ela está muito gasta, então tenta forçá-la sem sucesso. Parece que não é forte o suficiente, precisará de outra coisa para ajudá-lo a abri-la.</p>
+            <button class="btn-proximo" data-proximo="3">desistir</button>
+            <button class="btn-proximo" data-proximo="4">inspecionar o local</button>
+        </div>
+         <div class="passo" id="passo-2">
+            <img src="cenario-passo2.png" alt="">
+            <p>Você morreu xd</p>
+            
+            
+        </div>
+        <div class="passo" id="passo-3">
+            <img src="cenario-passo2.png" alt="">
+                <p>Você morreu xd.</p>
+                
+        </div>
+
+        <div class="passo" id="passo-4">
+            
+                <p>Você encontra um tijolo solto na estrutura, que usa para bater na porta e enfraquecer a fechadura, conseguindo escapar..</p>
+                <button class="btn-proximo" data-proximo="5">avançar pelos corredores</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <img src="libertad-01.jpg" alt="">
+                <p>Você conseguiu escapar da masmorra.</p>
+                <button class="btn-proximo" data-proximo="0">voltar</button>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
